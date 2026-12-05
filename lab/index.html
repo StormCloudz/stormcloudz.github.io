@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sidharth_samal.ipynb — Sidharth Samal, ML Researcher</title>
+  <meta name="description" content="Sidharth Samal – Assistant Professor of CSE at SRM University-AP. Machine learning, time-series forecasting, evolutionary optimization and low-resource healthcare AI." />
+  <meta name="author" content="Sidharth Samal" />
+  <meta name="theme-color" content="#0C0F14" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:title" content="Sidharth Samal – Machine Learning Researcher" />
+  <meta property="og:description" content="Assistant Professor at SRM University-AP: forecasting, evolutionary neural optimization and low-resource healthcare AI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stormcloudz.github.io/lab/" />
+  <meta property="og:image" content="https://stormcloudz.github.io/assets/images/profile.jpeg" />
+  <link rel="canonical" href="https://stormcloudz.github.io/lab/" />
+
+  <script>
+    (function () {
+      var t = localStorage.getItem('nb-theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1N6YKKLNPB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1N6YKKLNPB');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sidharth Samal",
+    "url": "https://stormcloudz.github.io/",
+    "jobTitle": "Assistant Professor, Machine Learning Researcher",
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "SRM University-AP" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Siksha 'O' Anusandhan (Deemed to be University)" },
+    "sameAs": [
+      "https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en",
+      "https://orcid.org/0000-0003-1004-5205",
+      "https://www.linkedin.com/in/sidharthsamal",
+      "https://www.researchgate.net/profile/Sidharth-Samal"
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#nb">Skip to notebook</a>
+
+<!-- ================= TOP BAR ================= -->
+<header class="topbar">
+  <div class="tabs">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="tab"><span class="tab-ico" aria-hidden="true">◆</span>sidharth_samal.ipynb</span>
+    <nav class="crumbs mono" aria-label="Location"><span>sidharth_samal</span><i>›</i><span class="cr-file">README.md</span><i>›</i><span class="cr-cell">markdown</span></nav>
+  </div>
+  <div class="bar-tools">
+    <button class="tool" id="runall" type="button" title="Run all cells again"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3l9 5-9 5z"/></svg><span>Run all</span></button>
+    <button class="tool" id="cmdk" type="button" title="Command palette"><kbd>⌘K</kbd><span class="sr">Open command palette</span></button>
+    <button class="tool" id="theme" type="button" title="Toggle theme"><span class="th-label">Lab Dark</span></button>
+    <span class="kernel" aria-live="polite"><i class="k-dot"></i><span class="k-name">Python 3</span><span class="k-state">idle</span></span>
+  </div>
+  <div class="exec-bar" aria-hidden="true"><span></span></div>
+</header>
+
+<div class="shell">
+  <!-- ================= FILE EXPLORER ================= -->
+  <aside class="explorer" aria-label="Files">
+    <p class="ex-head mono">Explorer</p>
+    <p class="ex-folder mono"><span aria-hidden="true">▾</span> sidharth_samal/</p>
+    <nav class="files">
+      <a href="#readme" data-target="readme"><span class="ico md" aria-hidden="true">M↓</span>README.md</a>
+      <a href="#about" data-target="about"><span class="ico md" aria-hidden="true">M↓</span>about.md</a>
+      <a href="#research" data-target="research"><span class="ico py" aria-hidden="true">py</span>research.py</a>
+      <a href="#publications" data-target="publications"><span class="ico bib" aria-hidden="true">{}</span>publications.bib</a>
+      <a href="#teaching" data-target="teaching"><span class="ico csv" aria-hidden="true">≡</span>teaching.csv</a>
+      <a href="#contact" data-target="contact"><span class="ico json" aria-hidden="true">{}</span>contact.json</a>
+      <span class="files-ind" aria-hidden="true"></span>
+    </nav>
+    <div class="ex-outline">
+      <p class="ex-head mono">Outline</p>
+      <ol class="mono outline"></ol>
+    </div>
+    <p class="ex-foot mono"><a class="back" href="../">← classic site</a><br />Updated Dec 2026 · Amaravati, IN</p>
+  </aside>
+
+  <!-- ================= NOTEBOOK ================= -->
+  <main class="nb" id="nb">
+
+    <!-- ===== README.md ===== -->
+    <div class="file" id="readme" data-file="README.md">
+      <section class="cell md">
+        <div class="gutter"></div>
+        <div class="body">
+          <p class="kicker mono"><span class="c"># README.md</span> · Assistant Professor · CSE · SRM University-AP</p>
+          <h1 class="title"><span class="t-line"><span>Sidharth</span></span> <span class="t-line"><span><em>Samal</em><span class="caret" aria-hidden="true"></span></span></span></h1>
+          <p class="lede">I build <mark>lightweight, interpretable</mark> machine-learning models for decisions that matter, from <b>financial forecasting</b> to <b>low-resource medical diagnosis</b>.</p>
+          <ul class="badges mono">
+            <li><i class="live"></i>open to collaborations</li>
+            <li>Amaravati, IN</li>
+            <li>177 citations · h-index 6</li>
+          </ul>
+          <p class="hint mono">Cells run as you scroll · <kbd>j</kbd><kbd>k</kbd> move · <kbd>⇧</kbd><kbd>↵</kbd> run cell · <kbd>/</kbd> or <kbd>⌘K</kbd> jump</p>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>1</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l"><span class="k">from</span> sidharth <span class="k">import</span> profile</span>
+<span class="l">profile.<span class="f">summary</span>()</span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>1</b>]:</span>
+            <div class="dict mono">
+              <span class="br">{</span>
+              <div><span class="s">'name'</span>: <span class="s">'Dr. Sidharth Samal'</span>,</div>
+              <div><span class="s">'role'</span>: <span class="s">'Assistant Professor, Dept. of CSE'</span>,</div>
+              <div><span class="s">'affiliation'</span>: <span class="s">'SRM University-AP, Amaravati'</span>,</div>
+              <div><span class="s">'phd'</span>: (<span class="s">'Siksha O Anusandhan'</span>, <span class="n">2025</span>),</div>
+              <div><span class="s">'focus'</span>: [<span class="s">'forecasting'</span>, <span class="s">'evolutionary NN'</span>, <span class="s">'MCDM'</span>, <span class="s">'healthcare AI'</span>],</div>
+              <div><span class="s">'citations'</span>: <span class="n">177</span>, <span class="s">'h_index'</span>: <span class="n">6</span>, <span class="s">'i10_index'</span>: <span class="n">4</span></div>
+              <span class="br">}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>2</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l"><span class="k">from</span> forecasting <span class="k">import</span> Holt, stream</span>
+<span class="l">model = <span class="f">Holt</span>(alpha=<span class="n">0.35</span>, beta=<span class="n">0.08</span>)</span>
+<span class="l"><span class="k">for</span> y <span class="k">in</span> <span class="f">stream</span>(<span class="s">"synthetic_index"</span>):   <span class="c"># live, in your browser</span></span>
+<span class="l">    model.<span class="f">update</span>(y).<span class="f">forecast</span>(h=<span class="n">40</span>, ci=<span class="n">0.95</span>)</span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>2</b>]:</span>
+            <figure class="live-fig">
+              <div class="live-head mono"><span class="rec" aria-hidden="true"></span><span>LIVE · Holt linear-trend model, fitted online in your browser</span><button class="live-toggle" type="button" aria-pressed="false">pause</button></div>
+              <canvas class="stream" role="img" aria-label="Animated chart: a synthetic price series streams in while a Holt forecasting model projects a dashed forecast with a widening 95% interval"></canvas>
+              <div class="live-stats mono">
+                <span>t <b data-k="t">0</b></span>
+                <span>y<sub>t</sub> <b data-k="y">–</b></span>
+                <span>ŷ<sub>t+1</sub> <b data-k="yhat">–</b></span>
+                <span>RMSE<sub>50</sub> <b data-k="rmse">–</b></span>
+                <span class="dim">α 0.35 · β 0.08</span>
+              </div>
+              <figcaption class="mono"><span class="lg lg-a"></span>observed <span class="lg lg-f"></span>forecast <span class="lg lg-c"></span>95% interval <span class="dim">· synthetic data</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== about.md ===== -->
+    <div class="file" id="about" data-file="about.md">
+      <section class="cell md">
+        <div class="gutter"></div>
+        <div class="body">
+          <h2 class="h2"><span class="hash mono">##</span> About</h2>
+          <div class="about">
+            <figure class="avatar">
+              <img src="../assets/images/profile.jpeg" alt="Portrait of Sidharth Samal" width="192" height="256" loading="lazy" />
+            </figure>
+            <div class="prose">
+              <p>I am an <b>Assistant Professor</b> in the Department of Computer Science &amp; Engineering at <b>SRM University-AP</b>. I work on <em>predictive modelling</em>, <em>hybrid neural networks</em> and <em>metaheuristic optimization</em>.</p>
+              <p>For my Ph.D. at Siksha 'O' Anusandhan I combined multi-criteria decision making (MCDM) with evolutionary optimization to design lightweight neural networks for financial time-series. What I care about is the trade-off between accuracy and interpretability: models that are technically strong <em>and</em> practical.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>3</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l">profile.<span class="f">timeline</span>().<span class="f">sort_values</span>(<span class="s">"year"</span>, ascending=<span class="k">False</span>)</span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>3</b>]:</span>
+            <div class="df-wrap">
+              <table class="df">
+                <thead><tr><th></th><th>year</th><th>role</th><th>institution</th></tr></thead>
+                <tbody>
+                  <tr><th>0</th><td class="mono">2025–now</td><td><b>Assistant Professor</b></td><td>Dept. of CSE, SEAS · SRM University-AP, Amaravati</td></tr>
+                  <tr><th>1</th><td class="mono">2025</td><td><b>Ph.D., CSE</b></td><td>Siksha 'O' Anusandhan · <em>Financial Time Series Analysis: An Integrated ML–MCDM Approach</em> · advisor <a href="https://scholar.google.co.in/citations?user=ngRgKl4AAAAJ&hl=en" target="_blank" rel="noopener">Prof. (Dr.) Rajashree Dash</a></td></tr>
+                  <tr><th>2</th><td class="mono">2025</td><td><b>Assistant Professor</b></td><td>ASET, Amity University Rajasthan, Jaipur (Apr–Jul)</td></tr>
+                  <tr><th>3</th><td class="mono">2019–22</td><td><b>Teaching Assistant</b></td><td>ITER, Siksha 'O' Anusandhan, Bhubaneswar</td></tr>
+                  <tr><th>4</th><td class="mono">2018</td><td><b>M.Tech, CSE</b></td><td>Siksha 'O' Anusandhan · <em>A TOPSIS Approach of Base Classifier Selection for Crow Search-Based Ensemble</em></td></tr>
+                </tbody>
+              </table>
+              <p class="df-shape mono">5 rows × 3 columns</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== research.py ===== -->
+    <div class="file" id="research" data-file="research.py">
+      <section class="cell md">
+        <div class="gutter"></div>
+        <div class="body">
+          <h2 class="h2"><span class="hash mono">##</span> Research</h2>
+          <p class="prose-lg">My research connects <b>machine learning</b> and <b>decision science</b>. I use evolutionary algorithms and MCDM to build robust, interpretable predictors for high-stakes problems in <mark>finance</mark> and <mark>healthcare</mark>.</p>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>4</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l"><span class="k">for</span> area <span class="k">in</span> research.areas:</span>
+<span class="l">    area.<span class="f">show</span>()</span></code></pre>
+          <div class="out">
+            <div class="areas">
+              <article class="area">
+                <p class="area-h mono"><span class="c"># A</span></p>
+                <h3>Time-series forecasting</h3>
+                <p>Hybrid ELM / RVFL predictors tuned with Crow Search, Swift Crow Search and Fruit Fly optimization for stock-index price and trend prediction.</p>
+                <p class="chips mono"><span>ELM</span><span>RVFL</span><span>OS-ELM</span><span>feature selection</span></p>
+              </article>
+              <article class="area">
+                <p class="area-h mono"><span class="c"># B</span></p>
+                <h3>Healthcare &amp; low-resource diagnostics</h3>
+                <p>MRI-based disease prediction with dimensionality reduction and transfer learning, ECG arrhythmia detection with low-resource models, and microarray genomics.</p>
+                <p class="chips mono"><span>MRI / CT</span><span>ECG</span><span>genomics</span><span>edge ML</span></p>
+              </article>
+              <article class="area">
+                <p class="area-h mono"><span class="c"># C</span></p>
+                <h3>Evolutionary neural optimization</h3>
+                <p>Metaheuristic weight and architecture tuning for low-latency models, with TOPSIS / VIKOR ranking to select models under resource constraints.</p>
+                <p class="chips mono"><span>metaheuristics</span><span>TOPSIS</span><span>VIKOR</span></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>5</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l"><span class="c"># headline results from the doctoral work</span></span>
+<span class="l">thesis.<span class="f">results</span>()</span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>5</b>]:</span>
+            <ul class="results">
+              <li><span class="res-n mono">−40<small>%</small></span><span>prediction error from a two-stage feature-selection framework, which also cut dimensionality by 35%</span></li>
+              <li><span class="res-n mono">−30<small>%</small></span><span>forecasting error from neural weight optimization with Swift Crow Search</span></li>
+              <li><span class="res-n mono">Δσ</span><span>an analysis of how activation-function choice affects convergence stability</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== publications.bib ===== -->
+    <div class="file" id="publications" data-file="publications.bib">
+      <section class="cell md">
+        <div class="gutter"></div>
+        <div class="body">
+          <h2 class="h2"><span class="hash mono">##</span> Publications</h2>
+          <p class="prose-sm">10 peer-reviewed papers (5 journal, 5 conference). Filter or search with the widget, sort by any column, and click a row to read its summary.</p>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>6</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l">pubs = <span class="f">read_bib</span>(<span class="s">"publications.bib"</span>)</span>
+<span class="l">widgets.<span class="f">interact</span>(pubs.query, kind=[<span class="s">"all"</span>, <span class="s">"journal"</span>, <span class="s">"conference"</span>], text=<span class="s">""</span>)</span></code></pre>
+          <div class="out">
+            <div class="widget">
+              <div class="toggle" role="tablist" aria-label="Filter by type">
+                <button role="tab" aria-selected="true" data-kind="all">all</button>
+                <button role="tab" aria-selected="false" data-kind="journal">journal</button>
+                <button role="tab" aria-selected="false" data-kind="conference">conference</button>
+              </div>
+              <label class="search mono"><span>text=</span><input type="search" placeholder="'ELM', 'TOPSIS', 'crow'…" aria-label="Search publications" /></label>
+            </div>
+            <div class="df-wrap">
+              <table class="df pubs">
+                <thead><tr>
+                  <th></th>
+                  <th><button data-sort="year" class="sorted" data-dir="desc">year <i aria-hidden="true">↓</i></button></th>
+                  <th>title</th>
+                  <th>venue</th>
+                  <th><button data-sort="cites">cites <i aria-hidden="true"></i></button></th>
+                  <th>doi</th>
+                </tr></thead>
+                <tbody>
+                  <tr data-kind="journal" data-year="2025" data-cites="4"><th>0</th><td class="mono">2025</td><td><b>Developing a two-stage optimized random vector functional link neural network based predictor model utilizing a swift crow search algorithm</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Cluster Computing</em> 28(3) <span class="idx">SCIE</span></td><td class="mono num">4</td><td><a class="mono" href="https://doi.org/10.1007/s10586-024-04875-9" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">Select the best features first, then tune an RVFL network with Swift Crow Search, an improved variant of CSA. On stock indices it improves both price and direction predictions over the baselines.</td></tr>
+
+                  <tr data-kind="journal" data-year="2023" data-cites="26"><th>1</th><td class="mono">2023</td><td><b>Developing a novel stock index trend predictor model by integrating multiple criteria decision-making with an optimized online sequential extreme learning machine</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Granular Computing</em> 8(3) <span class="idx">ESCI</span></td><td class="mono num">26</td><td><a class="mono" href="https://doi.org/10.1007/s41066-022-00338-x" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">An online OS-ELM–MCDM framework that predicts up/down trends from forecast prices. Built for streaming data, where a fast trend signal matters more than an exact price.</td></tr>
+
+                  <tr data-kind="journal" data-year="2022" data-cites="7"><th>2</th><td class="mono">2022</td><td><b>A novel MCDM ensemble approach of designing an ELM-based predictor for stock index price forecasting</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Intelligent Decision Technologies</em> 16(2) <span class="idx">ESCI</span></td><td class="mono num">7</td><td><a class="mono" href="https://doi.org/10.3233/IDT-210152" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">An occurrence-based rank-sum ensemble of MCDM methods decides which ELMs to include and how to weight them, giving more stable forecasts across market conditions.</td></tr>
+
+                  <tr data-kind="conference" data-year="2022" data-cites="2"><th>3</th><td class="mono">2022</td><td><b>Stock index movement prediction: A Crow Search-ELM approach</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Innovation in Electrical Power Eng., Comm. &amp; Computing Tech.</em> · Springer</td><td class="mono num">2</td><td><a class="mono" href="https://doi.org/10.1007/978-981-16-7076-3_30" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">The Crow Search Algorithm tunes an ELM for movement prediction: a compact demonstration of pairing a metaheuristic with a fast learner.</td></tr>
+
+                  <tr data-kind="conference" data-year="2022" data-cites="16"><th>4</th><td class="mono">2022</td><td><b>An empirical comparison of TOPSIS and VIKOR for ranking decision-making models</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Intelligent and Cloud Computing</em> · Springer</td><td class="mono num">16</td><td><a class="mono" href="https://doi.org/10.1007/978-981-16-9873-6_39" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">Compares two popular MCDM methods for ranking benchmark models, as practical guidance on choosing a ranking method for model selection.</td></tr>
+
+                  <tr data-kind="journal" data-year="2021" data-cites="8"><th>5</th><td class="mono">2021</td><td><b>A TOPSIS-ELM framework for stock index price movement prediction</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Intelligent Decision Technologies</em> 15(2) <span class="idx">ESCI</span></td><td class="mono num">8</td><td><a class="mono" href="https://doi.org/10.3233/IDT-200013" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">TOPSIS picks the best activation-function configuration for an ELM doing binary up/down prediction, a systematic way to choose activations.</td></tr>
+
+                  <tr data-kind="conference" data-year="2021" data-cites="1"><th>6</th><td class="mono">2021</td><td><b>A TWV classifier ensemble framework</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>Intelligent and Cloud Computing</em> · Springer</td><td class="mono num">1</td><td><a class="mono" href="https://doi.org/10.1007/978-981-15-5971-6_28" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">A TOPSIS-based weighted-voting ensemble for combining classifiers, aimed at more robust index-movement prediction.</td></tr>
+
+                  <tr data-kind="conference" data-year="2021" data-cites="3"><th>7</th><td class="mono">2021</td><td><b>A hybrid Fruit Fly ELM framework for stock index price movement prediction</b><span class="au">Samal, S. &amp; Dash, R.</span></td><td><em>APSIT 2021</em> · IEEE</td><td class="mono num">3</td><td><a class="mono" href="https://doi.org/10.1109/APSIT52773.2021.9641098" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">Fruit Fly optimization tunes ELM parameters for binary movement prediction.</td></tr>
+
+                  <tr data-kind="journal" data-year="2019" data-cites="86"><th>8</th><td class="mono">2019</td><td><b>An integrated TOPSIS crow search based classifier ensemble: In application to stock index price movement prediction</b><span class="au">Dash, R., Samal, S., Dash, R. &amp; Rautray, R.</span></td><td><em>Applied Soft Computing</em> 85 <span class="idx">SCIE</span></td><td class="mono num">86</td><td><a class="mono" href="https://doi.org/10.1016/j.asoc.2019.105784" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">TOPSIS ranks the classifiers and Crow Search tunes the ensemble weights. The hybrid beats majority voting and single classifiers on several indices.</td></tr>
+
+                  <tr data-kind="conference" data-year="2019" data-cites="18"><th>9</th><td class="mono">2019</td><td><b>A TOPSIS approach of ranking classifiers for stock index price movement prediction</b><span class="au">Dash, R., Samal, S., Rautray, R. &amp; Dash, R.</span></td><td><em>Soft Computing in Data Analytics (SCDA 2018)</em> · Springer</td><td class="mono num">18</td><td><a class="mono" href="https://doi.org/10.1007/978-981-13-0514-6_63" target="_blank" rel="noopener">↗</a></td></tr>
+                  <tr class="sum"><td colspan="6">Uses TOPSIS to rank base classifiers (RBF, SVM, kNN, …) on more than one metric, a principled way to compare learners.</td></tr>
+                </tbody>
+              </table>
+              <p class="df-shape mono"><span class="rows-n">10</span> rows × 5 columns</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>7</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l">pubs.<span class="f">plot</span>.<span class="f">barh</span>(x=<span class="s">"short"</span>, y=<span class="s">"cites"</span>)  <span class="c"># Google Scholar, Dec 2026</span></span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>7</b>]:</span>
+            <div class="metrics">
+              <div><span class="m-n mono" data-to="177">177</span><span class="m-l">citations</span></div>
+              <div><span class="m-n mono" data-to="6">6</span><span class="m-l">h-index</span></div>
+              <div><span class="m-n mono" data-to="4">4</span><span class="m-l">i10-index</span></div>
+              <a class="m-link mono" href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en" target="_blank" rel="noopener">Scholar ↗</a>
+            </div>
+            <div class="bars" role="img" aria-label="Citations per paper. Applied Soft Computing 2019 has 86; Granular Computing 2023 has 26; SCDA 2019 has 18; TOPSIS vs VIKOR 2022 has 16; the rest have 8 or fewer."></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== teaching.csv ===== -->
+    <div class="file" id="teaching" data-file="teaching.csv">
+      <section class="cell md">
+        <div class="gutter"></div>
+        <div class="body">
+          <h2 class="h2"><span class="hash mono">##</span> Teaching</h2>
+          <p class="prose-sm">I teach through hands-on labs and real-world problems. Coding, visualization and interpretation sit side by side, so the understanding goes beyond the formula.</p>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>8</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l">courses = pd.<span class="f">read_csv</span>(<span class="s">"teaching.csv"</span>)</span>
+<span class="l">courses[courses.institution == <span class="s">"SRM University-AP"</span>]  <span class="c"># 2025 – now</span></span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>8</b>]:</span>
+            <div class="df-wrap">
+              <table class="df courses">
+                <thead><tr><th></th><th>code</th><th>course</th><th>level</th></tr></thead>
+                <tbody>
+                  <tr><th>0</th><td class="mono">CSE 101</td><td><b>Fundamentals of Computing &amp; Programming in C</b><span class="au">Problem solving and structured programming: control flow, functions, arrays, pointers and memory.</span></td><td class="mono"><span class="lvl" style="--l:1"></span>Y1</td></tr>
+                  <tr><th>1</th><td class="mono">CSE 463</td><td><b>Data Warehousing &amp; Data Mining</b><span class="au">Multidimensional modelling, then classification, clustering and association-rule mining.</span></td><td class="mono"><span class="lvl" style="--l:3"></span>Y3</td></tr>
+                  <tr><th>2</th><td class="mono">CSE 457</td><td><b>Deep Learning</b><span class="au">CNNs, RNNs, LSTMs and GANs in TensorFlow, with a focus on deployment and interpretability.</span></td><td class="mono"><span class="lvl" style="--l:4"></span>Y4</td></tr>
+                </tbody>
+              </table>
+              <p class="df-shape mono">3 rows × 3 columns</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>9</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l"><span class="k">for</span> g <span class="k">in</span> supervision.groups(status=<span class="s">"active"</span>):</span>
+<span class="l">    g.<span class="f">plot_signal</span>()</span></code></pre>
+          <div class="out">
+            <div class="groups">
+              <article class="group">
+                <svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="tr" pathLength="1" d="M0 48 L22 43 L38 46 L58 34 L76 38 L98 28 L116 31 L136 22 L156 26 L176 16 L196 21 L214 12 L234 16 L250 9"/><path class="tr-f" d="M250 9 L300 3"/></svg>
+                <p class="mono g-id"><i class="live"></i>group_01 · active</p>
+                <h3>Financial time-series forecasting</h3>
+                <p>Lightweight predictors for stock-index price and trend forecasting, building on optimized ELM / RVFL networks.</p>
+              </article>
+              <article class="group">
+                <svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="tr ecg" pathLength="1" d="M0 36 L46 36 L54 31 L62 36 L78 36 L84 41 L91 6 L98 52 L105 36 L126 36 L138 28 L150 36 L184 36 L192 31 L200 36 L214 36 L220 41 L227 6 L234 52 L241 36 L262 36 L274 28 L286 36 L300 36"/></svg>
+                <p class="mono g-id"><i class="live"></i>group_02 · active</p>
+                <h3>ECG arrhythmia detection</h3>
+                <p>Low-resource models that classify heart-rhythm abnormalities from ECG signals, built to run on constrained hardware.</p>
+              </article>
+            </div>
+            <p class="stdout mono">&gt;&gt;&gt; also mentoring 10+ B.Tech project groups applying ML / DL to real-world problems</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>10</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l">courses[courses.institution != <span class="s">"SRM University-AP"</span>], fdp</span></code></pre>
+          <div class="out">
+            <span class="out-prompt mono">Out[<b>10</b>]:</span>
+            <div class="two">
+              <div>
+                <p class="mono sub"><span class="c"># earlier teaching</span></p>
+                <ul class="kv">
+                  <li><span class="mono dim">Apr–Jul 2025</span><span><b>Amity University Rajasthan</b>: Assistant Professor; Machine Learning, Deep Learning, predictive-modelling labs</span></li>
+                  <li><span class="mono dim">2019–2022</span><span><b>ITER, SOA</b>: Teaching Assistant; labs for core CS courses, mentored 15+ UG research projects</span></li>
+                </ul>
+              </div>
+              <div>
+                <p class="mono sub"><span class="c"># faculty development (Amity University Rajasthan)</span></p>
+                <ul class="kv">
+                  <li><span class="mono dim">Jun 2025</span><span>AI-Powered Tools for Academic Research Writing</span></li>
+                  <li><span class="mono dim">May 2025</span><span>Research Insights in ML &amp; Neural Networks</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===== contact.json ===== -->
+    <div class="file" id="contact" data-file="contact.json">
+      <section class="cell md">
+        <div class="gutter"></div>
+        <div class="body">
+          <h2 class="h2"><span class="hash mono">##</span> Contact</h2>
+          <p class="prose-lg">I'm open to research collaborations, student supervision and talks on <mark>forecasting, optimization and applied ML</mark>.</p>
+        </div>
+      </section>
+
+      <section class="cell code">
+        <div class="gutter"><span class="prompt mono">In [<b>11</b>]:</span></div>
+        <div class="body">
+<pre class="src"><code><span class="l"><span class="k">import</span> json; <span class="f">print</span>(json.<span class="f">dumps</span>(profile.contact, indent=<span class="n">2</span>))</span></code></pre>
+          <div class="out">
+            <div class="json mono">
+              <span class="br">{</span>
+              <div class="jl"><span class="s">"email"</span>: <span class="s">"sidharth.s[at]srmap[dot]edu[dot]in"</span>, <button class="copy" type="button" data-u="sidharth.s" data-d="srmap.edu.in"><span>copy</span><span>copied ✓</span></button></div>
+              <div class="jl"><span class="s">"scholar"</span>: <a href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en" target="_blank" rel="noopener">"RoRMRZ4AAAAJ"</a>,</div>
+              <div class="jl"><span class="s">"orcid"</span>: <a href="https://orcid.org/0000-0003-1004-5205" target="_blank" rel="noopener">"0000-0003-1004-5205"</a>,</div>
+              <div class="jl"><span class="s">"scopus"</span>: <a href="https://www.scopus.com/authid/detail.uri?authorId=57203780750" target="_blank" rel="noopener">"57203780750"</a>,</div>
+              <div class="jl"><span class="s">"web_of_science"</span>: <a href="https://www.webofscience.com/wos/author/record/AAZ-2131-2021" target="_blank" rel="noopener">"AAZ-2131-2021"</a>,</div>
+              <div class="jl"><span class="s">"researchgate"</span>: <a href="https://www.researchgate.net/profile/Sidharth-Samal" target="_blank" rel="noopener">"Sidharth-Samal"</a>,</div>
+              <div class="jl"><span class="s">"linkedin"</span>: <a href="https://www.linkedin.com/in/sidharthsamal" target="_blank" rel="noopener">"sidharthsamal"</a>,</div>
+              <div class="jl"><span class="s">"github"</span>: <a href="https://github.com/StormCloudz" target="_blank" rel="noopener">"StormCloudz"</a></div>
+              <span class="br">}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cell code last">
+        <div class="gutter"><span class="prompt mono">In [ ]:</span></div>
+        <div class="body">
+<pre class="src empty"><code><span class="cursor" aria-hidden="true"></span></code></pre>
+        </div>
+      </section>
+    </div>
+
+    <footer class="status mono">
+      <span>© <span id="yr">2026</span> Sidharth Samal</span>
+      <span class="st-file">README.md</span>
+      <span><a href="../">← classic site</a> · UTF-8 · Python 3 · Updated Dec 2026</span>
+    </footer>
+  </main>
+
+  <aside class="minimap" aria-label="Minimap">
+    <div class="mm-track"></div>
+    <div class="mm-view" aria-hidden="true"></div>
+  </aside>
+</div>
+
+<div class="toast mono" role="status" aria-live="polite"></div>
+
+<!-- ================= MOBILE DOCK + SHEET ================= -->
+<nav class="dock" aria-label="Notebook navigation">
+  <button class="dock-file mono" id="dockbtn" type="button" aria-expanded="false" aria-controls="sheet"><span class="ico md" aria-hidden="true">M↓</span><span class="dock-name">README.md</span><span class="chev" aria-hidden="true">▴</span></button>
+  <button class="dock-k mono" type="button" data-open-cmd>/</button>
+</nav>
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-scrim" data-close-sheet></div>
+  <div class="sheet-panel">
+    <span class="grip" aria-hidden="true"></span>
+    <p class="ex-folder mono">▾ sidharth_samal/</p>
+    <nav class="files sheet-files"></nav>
+  </div>
+</div>
+
+<!-- ================= COMMAND PALETTE ================= -->
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+  <div class="pal-scrim" data-close-pal></div>
+  <div class="pal-box">
+    <label class="pal-input mono"><span aria-hidden="true">&gt;</span><input type="text" placeholder="Go to file or run a command…" aria-label="Command" autocomplete="off" spellcheck="false" /></label>
+    <ul class="pal-list mono" role="listbox"></ul>
+    <p class="pal-foot mono"><kbd>↑</kbd><kbd>↓</kbd> navigate <kbd>↵</kbd> select <kbd>esc</kbd> close</p>
+  </div>
+</div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

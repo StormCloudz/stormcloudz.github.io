@@ -1,30 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <!-- Basic Setup -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Title (Clean & SEO Optimized) -->
   <title>Sidharth Samal – Machine Learning Researcher</title>
-
-  <!-- SEO Meta -->
-  <meta name="description" content="Sidharth Samal – Assistant Professor at SRM University-AP. Research in machine learning, time-series forecasting, and healthcare AI." />
+  <meta name="description" content="Sidharth Samal – Assistant Professor of Computer Science & Engineering at SRM University-AP. Research in machine learning, time-series forecasting, evolutionary optimization and healthcare AI." />
   <meta name="author" content="Sidharth Samal" />
-
-  <!-- Canonical URL -->
+  <meta name="theme-color" content="#F4F2ED" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0F1012" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://stormcloudz.github.io/" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
-  <!-- Favicon -->
-  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
-
-  <!-- Open Graph (for social + better Google understanding) -->
   <meta property="og:title" content="Sidharth Samal – Machine Learning Researcher" />
-  <meta property="og:description" content="Assistant Professor at SRM University-AP working on machine learning, forecasting, and healthcare AI." />
+  <meta property="og:description" content="Assistant Professor at SRM University-AP working on machine learning, forecasting, evolutionary optimization and healthcare AI." />
   <meta property="og:url" content="https://stormcloudz.github.io/" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://stormcloudz.github.io/assets/images/profile.jpeg" />
 
-  <!-- Styles -->
+  <!-- Apply saved / system theme before paint -->
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
 
   <!-- Google Analytics -->
@@ -36,422 +42,465 @@
     gtag('config', 'G-1N6YKKLNPB');
   </script>
 
-  <!-- Structured Data (Schema.org for Person) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Sidharth Samal",
     "url": "https://stormcloudz.github.io/",
+    "image": "https://stormcloudz.github.io/assets/images/profile.jpeg",
     "jobTitle": "Assistant Professor, Machine Learning Researcher",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "SRM University-AP"
-    },
-    "alumniOf": {
-      "@type": "Organization",
-      "name": "Siksha 'O' Anusandhan (Deemed to be University)"
-    },
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "SRM University-AP" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Siksha 'O' Anusandhan (Deemed to be University)" },
+    "knowsAbout": ["Machine Learning", "Time-Series Forecasting", "Evolutionary Computation", "Multi-Criteria Decision Making", "Medical Imaging"],
     "sameAs": [
       "https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en",
       "https://www.linkedin.com/in/sidharthsamal",
       "https://orcid.org/0000-0003-1004-5205",
+      "https://www.researchgate.net/profile/Sidharth-Samal",
+      "https://www.scopus.com/authid/detail.uri?authorId=57203780750",
+      "https://www.webofscience.com/wos/author/record/AAZ-2131-2021",
       "https://github.com/StormCloudz"
     ]
   }
   </script>
-
 </head>
 <body>
 
-<!-- Hamburger Menu (Mobile Only) -->
-<div class="hamburger" id="hamburger">
-  <span></span>
-  <span></span>
-  <span></span>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <a href="#top" class="mark" aria-label="Sidharth Samal, back to top">
+    <span class="mark-s" aria-hidden="true">S</span>
+    <span class="mark-name">Sidharth&nbsp;Samal</span>
+  </a>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#contact">Contact</a>
+    <span class="nav-ind" aria-hidden="true"></span>
+  </nav>
+
+  <div class="header-tools">
+    <button class="theme" type="button" aria-label="Toggle colour theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path class="theme-half" d="M12 7a5 5 0 0 1 0 10z"/></svg>
+    </button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-label"><span>Menu</span><span>Close</span></span>
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ OVERLAY MENU ============ -->
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-inner" aria-label="Sections">
+    <ol>
+      <li><a href="#top"><span class="mono">00</span><span class="menu-word">Index</span></a></li>
+      <li><a href="#about"><span class="mono">01</span><span class="menu-word">About</span></a></li>
+      <li><a href="#research"><span class="mono">02</span><span class="menu-word">Research</span></a></li>
+      <li><a href="#publications"><span class="mono">03</span><span class="menu-word">Publications</span></a></li>
+      <li><a href="#teaching"><span class="mono">04</span><span class="menu-word">Teaching</span></a></li>
+      <li><a href="#contact"><span class="mono">05</span><span class="menu-word">Contact</span></a></li>
+    </ol>
+    <div class="menu-foot mono">
+      <span>Amaravati, Andhra Pradesh · IN</span>
+      <span><a href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a> / <a href="https://orcid.org/0000-0003-1004-5205" target="_blank" rel="noopener">ORCID</a> / <a href="https://www.linkedin.com/in/sidharthsamal" target="_blank" rel="noopener">LinkedIn</a></span>
+    </div>
+  </nav>
 </div>
 
-<div class="layout">
+<main id="main">
 
-  <!-- Sidebar -->
-  <aside class="sidebar">
-    <h2>SIDHARTH</h2>
-    <nav class="menu">
-      <a href="#home">HOME</a>
-      <a href="#research">RESEARCH</a>
-      <a href="#publications">PUBLICATIONS</a>
-      <a href="#teaching">TEACHING</a>
-      <a href="#biography">BIOGRAPHY</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
-  </aside>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" data-label="Index">
+    <div class="wrap">
+      <p class="eyebrow mono reveal-line"><span>Assistant Professor · CSE · SRM University-AP</span></p>
 
-  <!-- Main -->
-  <main class="main">
+      <h1 class="hero-title">
+        <span class="line"><span>Sidharth</span></span>
+        <span class="line"><span><em>Samal</em></span></span>
+      </h1>
 
-    <!-- HOME -->
-    <section id="home" class="fade-section">
-      <div class="hero-wrapper">
-        <div class="hero-img">
-          <img src="assets/images/profile.jpeg" alt="Profile" />
+      <p class="hero-lede reveal-line"><span>I build lightweight, interpretable machine-learning models for decisions that matter, from <b>forecasting financial markets</b> to <b>medical diagnosis</b>.</span></p>
+    </div>
+
+    <figure class="signal" aria-hidden="true">
+      <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+        <path class="signal-cone" d=""/>
+        <path class="signal-past" d=""/>
+        <path class="signal-future" d=""/>
+        <line class="signal-now" x1="0" y1="0" x2="0" y2="220"/>
+      </svg>
+      <span class="signal-dot"></span>
+      <figcaption class="signal-tag mono"><span>t&nbsp;=&nbsp;now</span><span>→ forecast</span></figcaption>
+    </figure>
+
+    <div class="wrap hero-foot">
+      <dl class="hero-meta mono">
+        <div><dt>Focus</dt><dd>Forecasting · Evolutionary NN · MCDM · Medical imaging</dd></div>
+        <div><dt>Based</dt><dd>Amaravati, India</dd></div>
+      </dl>
+      <a href="#about" class="scroll-cue mono" aria-label="Scroll to About">Scroll <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" data-label="About">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num mono">01</span>
+        <h2>About</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="about-grid">
+        <figure class="portrait reveal">
+          <img src="assets/images/profile.jpeg" alt="Portrait of Sidharth Samal" width="192" height="256" loading="lazy" />
+          <figcaption class="mono">Dr. Sidharth Samal</figcaption>
+        </figure>
+
+        <div class="about-text">
+          <p class="big reveal">I am an <strong>Assistant Professor</strong> in the Department of Computer Science &amp; Engineering at <strong>SRM University-AP</strong>. My research covers <em>predictive modelling</em>, <em>hybrid neural networks</em> and <em>metaheuristic optimization</em>.</p>
+          <p class="reveal">I earned my Ph.D. from Siksha 'O' Anusandhan (Deemed to be University), where I combined multi-criteria decision making (MCDM) with evolutionary optimization to design lightweight neural networks for financial time-series. I care about the balance between accuracy and interpretability: models that are technically strong <em>and</em> usable.</p>
         </div>
-        <div class="hero-text">
-          <div class="signature"><h1>Sidharth Samal</h1><hr></div> <h2>MACHINE LEARNING<br>RESEARCHER</h2> <hr>
-          <!-- <h2>MACHINE LEARNING<br>RESEARCHER</h2> -->
-          <!-- <hr> -->
-          <p>
-            Assistant Professor at SRM University-AP.<br>
-            Focused on predictive modeling, and diagnostic AI.
-          </p>
-          <!-- <div class="signature">Sidharth Samal</div> -->
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="t-when mono">2025 — Now</span>
+          <div><h3>Assistant Professor</h3><p>Dept. of CSE, School of Engineering &amp; Sciences · SRM University-AP, Amaravati</p></div>
+        </li>
+        <li class="reveal">
+          <span class="t-when mono">2025</span>
+          <div><h3>Ph.D., Computer Science &amp; Engineering</h3><p>Siksha 'O' Anusandhan, Bhubaneswar · <em>Financial Time Series Analysis: An Integrated Machine Learning–MCDM Approach</em> · Advisor <a href="https://scholar.google.co.in/citations?user=ngRgKl4AAAAJ&hl=en" target="_blank" rel="noopener">Prof. (Dr.) Rajashree Dash</a></p></div>
+        </li>
+        <li class="reveal">
+          <span class="t-when mono">Apr — Jul 2025</span>
+          <div><h3>Assistant Professor</h3><p>ASET, Amity University Rajasthan, Jaipur</p></div>
+        </li>
+        <li class="reveal">
+          <span class="t-when mono">2019 — 2022</span>
+          <div><h3>Teaching Assistant</h3><p>ITER, Siksha 'O' Anusandhan, Bhubaneswar</p></div>
+        </li>
+        <li class="reveal">
+          <span class="t-when mono">2018</span>
+          <div><h3>M.Tech, Computer Science &amp; Engineering</h3><p>Siksha 'O' Anusandhan · <em>A TOPSIS Approach of Base Classifier Selection for Crow Search-Based Ensemble</em></p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="section" id="research" data-label="Research">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num mono">02</span>
+        <h2>Research</h2>
+        <span class="rule"></span>
+      </header>
+
+      <p class="big reveal measure">My work connects <strong>machine learning</strong> and <strong>decision science</strong>. I use evolutionary algorithms and MCDM to build robust, interpretable predictors for high-stakes problems in finance and healthcare.</p>
+
+      <div class="areas">
+        <article class="area reveal">
+          <span class="area-i mono">A</span>
+          <h3>Time-series forecasting</h3>
+          <p>Hybrid ELM / RVFL predictors tuned with Crow Search, Swift Crow Search and Fruit Fly optimization for stock-index price and trend prediction.</p>
+          <p class="area-k mono">ELM · RVFL · OS-ELM · Feature selection</p>
+        </article>
+        <article class="area reveal">
+          <span class="area-i mono">B</span>
+          <h3>Healthcare diagnostics &amp; imaging</h3>
+          <p>MRI-based disease prediction with dimensionality reduction and transfer learning, ECG arrhythmia detection with low-resource models, and microarray genomics.</p>
+          <p class="area-k mono">MRI / CT · ECG · Genomics · Transfer learning</p>
+        </article>
+        <article class="area reveal">
+          <span class="area-i mono">C</span>
+          <h3>Evolutionary neural optimization</h3>
+          <p>Metaheuristic weight and architecture tuning for low-latency models, with TOPSIS / VIKOR ranking to select models in resource-constrained settings.</p>
+          <p class="area-k mono">Metaheuristics · TOPSIS · VIKOR · Edge ML</p>
+        </article>
+      </div>
+
+      <div class="thesis reveal">
+        <p class="mono label">From the doctoral work</p>
+        <ul>
+          <li><span class="num">−40%</span><span>prediction error from a two-stage feature-selection framework, which also cut dimensionality by 35%</span></li>
+          <li><span class="num">−30%</span><span>forecasting error from neural weight optimization with Swift Crow Search</span></li>
+          <li><span class="num">Δσ</span><span>an analysis of how activation-function choice affects convergence stability in neural forecasters</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PUBLICATIONS ============ -->
+  <section class="section" id="publications" data-label="Publications">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num mono">03</span>
+        <h2>Publications</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="metrics reveal">
+        <div><span class="count" data-to="177">177</span><span class="mono">Citations</span></div>
+        <div><span class="count" data-to="6">6</span><span class="mono">h-index</span></div>
+        <div><span class="count" data-to="4">4</span><span class="mono">i10-index</span></div>
+        <div><span class="count" data-to="10">10</span><span class="mono">Peer-reviewed papers</span></div>
+        <p class="metrics-src mono">Google Scholar · December 2026 · <a href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en" target="_blank" rel="noopener">Profile ↗</a></p>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Filter publications">
+        <button role="tab" aria-selected="true" data-filter="all">All <sup>10</sup></button>
+        <button role="tab" aria-selected="false" data-filter="journal">Journal <sup>5</sup></button>
+        <button role="tab" aria-selected="false" data-filter="conference">Conference <sup>5</sup></button>
+        <span class="filter-ind" aria-hidden="true"></span>
+      </div>
+
+      <ol class="pubs">
+        <li class="pub" data-type="journal">
+          <span class="pub-year mono">2025</span>
+          <div class="pub-body">
+            <h3>Developing a two-stage optimized random vector functional link neural network based predictor model utilizing a swift crow search algorithm</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Cluster Computing</em>, 28(3), 161 · <span class="tag">SCIE</span></p>
+            <details><summary class="mono">Summary</summary><p>A two-step forecasting setup: select the best features first, then tune an RVFL network with Swift Crow Search, an improved variant of CSA. On stock indices it improves both price and direction predictions over the baselines.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1007/s10586-024-04875-9" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="journal">
+          <span class="pub-year mono">2023</span>
+          <div class="pub-body">
+            <h3>Developing a novel stock index trend predictor model by integrating multiple criteria decision-making with an optimized online sequential extreme learning machine</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Granular Computing</em>, 8(3), 411–440 · <span class="tag">ESCI</span></p>
+            <details><summary class="mono">Summary</summary><p>Predicts up/down trends from forecast prices with an OS-ELM–MCDM framework that learns online. Useful for streaming data, where a fast trend signal matters more than an exact price.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1007/s41066-022-00338-x" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="journal">
+          <span class="pub-year mono">2022</span>
+          <div class="pub-body">
+            <h3>A novel MCDM ensemble approach of designing an ELM-based predictor for stock index price forecasting</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Intelligent Decision Technologies</em>, 16(2), 387–406 · <span class="tag">ESCI</span></p>
+            <details><summary class="mono">Summary</summary><p>An ensemble of MCDM-ELM models in which an occurrence-based rank-sum ensemble decides which models to include and how to weight them. It beats single ELMs and gives more stable forecasts across market conditions.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.3233/IDT-210152" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="conference">
+          <span class="pub-year mono">2022</span>
+          <div class="pub-body">
+            <h3>Stock index movement prediction: A Crow Search-ELM approach</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Innovation in Electrical Power Engineering, Communication, and Computing Technology</em>, pp. 349–356 · Springer</p>
+            <details><summary class="mono">Summary</summary><p>Uses the Crow Search Algorithm to tune an ELM for movement prediction: a compact, practical demonstration of pairing a metaheuristic with a fast learner for financial forecasting.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1007/978-981-16-7076-3_30" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="conference">
+          <span class="pub-year mono">2022</span>
+          <div class="pub-body">
+            <h3>An empirical comparison of TOPSIS and VIKOR for ranking decision-making models</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Intelligent and Cloud Computing</em>, pp. 429–437 · Springer</p>
+            <details><summary class="mono">Summary</summary><p>Compares two popular MCDM methods for ranking benchmark models, as practical guidance on choosing a ranking method for model selection.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1007/978-981-16-9873-6_39" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="journal">
+          <span class="pub-year mono">2021</span>
+          <div class="pub-body">
+            <h3>A TOPSIS-ELM framework for stock index price movement prediction</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Intelligent Decision Technologies</em>, 15(2), 201–220 · <span class="tag">ESCI</span></p>
+            <details><summary class="mono">Summary</summary><p>Pairs TOPSIS with ELM to choose the best activation-function configuration for binary up/down prediction, giving a systematic way to select an ELM's activation function.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.3233/IDT-200013" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="conference">
+          <span class="pub-year mono">2021</span>
+          <div class="pub-body">
+            <h3>A TWV classifier ensemble framework</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>Intelligent and Cloud Computing</em>, pp. 255–262 · Springer</p>
+            <details><summary class="mono">Summary</summary><p>A TOPSIS-based weighted-voting ensemble for combining classifiers, aimed at more robust index-movement prediction.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1007/978-981-15-5971-6_28" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="conference">
+          <span class="pub-year mono">2021</span>
+          <div class="pub-body">
+            <h3>A hybrid Fruit Fly ELM framework for stock index price movement prediction</h3>
+            <p class="pub-meta"><b>Samal, S.</b> &amp; Dash, R. · <em>APSIT 2021</em>, pp. 1–5 · IEEE</p>
+            <details><summary class="mono">Summary</summary><p>Combines the Fruit Fly optimization algorithm with an ELM to tune model parameters for binary movement prediction.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1109/APSIT52773.2021.9641098" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="journal">
+          <span class="pub-year mono">2019</span>
+          <div class="pub-body">
+            <h3>An integrated TOPSIS crow search based classifier ensemble: In application to stock index price movement prediction</h3>
+            <p class="pub-meta">Dash, R., <b>Samal, S.</b>, Dash, R. &amp; Rautray, R. · <em>Applied Soft Computing</em>, 85, 105784 · <span class="tag">SCIE</span></p>
+            <details><summary class="mono">Summary</summary><p>Uses TOPSIS to rank classifiers and Crow Search to tune ensemble weights. On several indices the hybrid ensemble beats plain majority voting and single classifiers.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1016/j.asoc.2019.105784" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+        <li class="pub" data-type="conference">
+          <span class="pub-year mono">2019</span>
+          <div class="pub-body">
+            <h3>A TOPSIS approach of ranking classifiers for stock index price movement prediction</h3>
+            <p class="pub-meta">Dash, R., <b>Samal, S.</b>, Rautray, R. &amp; Dash, R. · <em>Soft Computing in Data Analytics (SCDA 2018)</em>, pp. 665–674 · Springer</p>
+            <details><summary class="mono">Summary</summary><p>Early work that uses TOPSIS to rank classifiers (RBF, SVM, kNN, …) for movement prediction, a principled way to compare base learners on more than one metric.</p></details>
+          </div>
+          <a class="pub-doi mono" href="https://doi.org/10.1007/978-981-13-0514-6_63" target="_blank" rel="noopener">DOI ↗</a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ TEACHING ============ -->
+  <section class="section" id="teaching" data-label="Teaching">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num mono">04</span>
+        <h2>Teaching</h2>
+        <span class="rule"></span>
+      </header>
+
+      <p class="big reveal measure">I teach through hands-on labs and real-world problems. Coding, visualization and interpretation sit side by side, so the understanding goes beyond the formula.</p>
+
+      <!-- Courses -->
+      <div class="tblock">
+        <div class="tblock-head reveal">
+          <p class="mono label">Courses</p>
+          <p class="tblock-sub">SRM University-AP<br /><span class="mono dim">2025 — now</span></p>
+        </div>
+        <ol class="course-list">
+          <li class="course reveal">
+            <span class="course-code mono">CSE 101</span>
+            <div class="course-body">
+              <h3>Fundamentals of Computing &amp; Programming in C</h3>
+              <p>Problem solving and structured programming: control flow, functions, arrays, pointers and memory.</p>
+            </div>
+            <span class="level mono" aria-label="B.Tech year 1"><i class="on"></i><i></i><i></i><i></i><b>Year 1</b></span>
+          </li>
+          <li class="course reveal">
+            <span class="course-code mono">CSE 463</span>
+            <div class="course-body">
+              <h3>Data Warehousing &amp; Data Mining</h3>
+              <p>Warehousing and multidimensional modelling, then classification, clustering and association-rule mining.</p>
+            </div>
+            <span class="level mono" aria-label="B.Tech year 3"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><b>Year 3</b></span>
+          </li>
+          <li class="course reveal">
+            <span class="course-code mono">CSE 457</span>
+            <div class="course-body">
+              <h3>Deep Learning</h3>
+              <p>CNNs, RNNs, LSTMs and GANs, built hands-on in TensorFlow, with a focus on deployment and interpretability.</p>
+            </div>
+            <span class="level mono" aria-label="B.Tech year 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><b>Year 4</b></span>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Supervision -->
+      <div class="tblock">
+        <div class="tblock-head reveal">
+          <p class="mono label">Supervision</p>
+          <p class="tblock-sub">Student research groups<br /><span class="mono dim">2 active</span></p>
+        </div>
+        <div>
+          <div class="groups">
+            <article class="group reveal">
+              <svg class="group-trace" viewBox="0 0 240 48" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path pathLength="1" d="M0 38 L18 34 L30 36 L46 27 L60 30 L78 22 L92 25 L108 18 L124 21 L140 13 L156 17 L170 10 L186 14 L200 8"/><path class="fut" pathLength="1" d="M200 8 L240 3"/></svg>
+              <p class="mono group-id"><span class="live"></span>Group 01 · Active</p>
+              <h3>Financial time-series forecasting</h3>
+              <p>Lightweight predictors for stock-index price and trend forecasting, building on optimized ELM / RVFL networks.</p>
+            </article>
+            <article class="group reveal">
+              <svg class="group-trace" viewBox="0 0 240 48" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path pathLength="1" d="M0 30 L40 30 L48 26 L56 30 L68 30 L74 34 L80 4 L86 42 L92 30 L110 30 L122 24 L134 30 L160 30 L168 26 L176 30 L188 30 L194 34 L200 4 L206 42 L212 30 L240 30"/></svg>
+              <p class="mono group-id"><span class="live"></span>Group 02 · Active</p>
+              <h3>ECG arrhythmia detection</h3>
+              <p>Low-resource models that classify heart-rhythm abnormalities from ECG signals, built to run on constrained hardware.</p>
+            </article>
+          </div>
+          <p class="group-note">Also mentoring <strong>10+ B.Tech project groups</strong> applying ML / DL to real-world problems.</p>
         </div>
       </div>
-      <a href="#research" class="down-arrow"></a>
-    </section>
-    <div class="page-separator"></div>
 
-<!-- RESEARCH -->
-<section id="research" class="fade-section">
-  <h2>Research</h2>
-
-  <div class="research-overview">
-    <p>
-      My research bridges <strong>machine learning</strong> and <strong>decision sciences</strong>, developing <em>robust, interpretable models</em> for high-stakes applications. Drawing from metaheuristic optimization and MCDM, I focus on predictive systems that deliver actionable insights in <strong>finance</strong> and <strong>healthcare</strong>.
-    </p>
-    <p>
-      With expertise in processing <strong>MRI/CT scans</strong>, <strong>microarray genomics data</strong>, and <strong>evolutionary algorithms</strong>, I design <strong>lightweight neural architectures</strong> for edge deployment and real-time diagnostics.
-    </p>
-  </div>
-
-  <div class="research-areas">
-    <h3>1. Time-Series Forecasting</h3>
-    <ul class="area-bullets">
-      <!-- <li>Hybrid ELM predictors tuned by <strong>Crow Search</strong> and <strong>Fruit Fly algorithms</strong> for stock index trends (SCIE: <em>Cluster Computing</em>, 2025; <em>Applied Soft Computing</em>, 2019).</li>
-      <li>MCDM-integrated OS-ELM for movement prediction (ESCI: <em>Granular Computing</em>, 2023; <em>Intelligent Decision Technologies</em>, 2022).</li> -->
-    </ul>
-
-    <h3>2. Healthcare Diagnostics & Medical Imaging</h3>
-    <ul class="area-bullets">
-      <!-- <li>Ensemble classifiers for <strong>MRI/CT image analysis</strong> and <strong>genomics biomarker discovery</strong> using granular computing (ongoing; builds on ELM frameworks).</li>
-      <li>Explainable AI for diagnostic decision-making, leveraging <strong>microarray data</strong> and lightweight NNs for edge devices.</li> -->
-    </ul>
-
-    <h3>3. Evolutionary Neural Optimization</h3>
-    <ul class="area-bullets">
-      <!-- <li>Metaheuristic-tuned RVFL and TOPSIS-ELM for low-latency inference (Conference: Springer, 2022; IEEE APSIT, 2021).</li>
-      <li>VIKOR/TOPSIS comparisons for ranking lightweight architectures in resource-constrained environments.</li> -->
-    </ul>
-  </div>
-
-  <div class="core-expertise">
-    <h3>Core Expertise</h3>
-    <p>Evolutionary algorithms, lightweight NNs, medical data processing (MRI/CT, genomics), MCDM.</p>
-  </div>
-
-  <a href="#publications" class="down-arrow"></a>
-</section>
-<div class="page-separator"></div>
-
-<!-- PUBLICATIONS -->
-<section id="publications" class="fade-section">
-  <h2>Publications</h2>
-
-  <!-- GOOGLE SCHOLAR CARD (same style as Contact) -->
-  <div class="pub-scholar-card">
-    <a href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en" target="_blank" class="social-icon" title="Google Scholar">
-      <img src="assets/images/Gscholar_logo.png" alt="Google Scholar">
-      <!-- <span>Google Scholar</span> -->
-    </a>
-  </div>
-
-  <h3 class="pub-heading">Journal Articles <span class="pub-count">(5)</span></h3>
-  <ol class="pub-list compact">
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2025). Developing a two stage optimized random vector functional link neural network based predictor model utilizing a swift crow search algorithm. 
-      <em>Cluster Computing</em>, 28(3), 161. 
-      <!-- <span class="tag scie">SCIE</span>  -->
-      <a href="https://doi.org/10.1007/s10586-024-04875-9" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> A two‑step forecasting setup: first pick the best features, then tune the RVFL neural net using a Swift Crow Search Algorithm, an improved variant of the original CSA. Applied to stock indices, it improves both price and direction predictions compared to baselines.</p>
-    </li>
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2023). Developing a novel stock index trend predictor model by integrating multiple criteria decision-making with an optimized online sequential extreme learning machine. 
-      <em>Granular Computing</em>, 8(3), 411–440. 
-      <!-- <span class="tag esci">ESCI</span>  -->
-      <a href="https://doi.org/10.1007/s41066-022-00338-x" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Focuses on predicting trend (up/down) based of predicted Price of a stock index using an OSELM-MCDM framework that learns online. Handy for streaming data where quick trend signals matter more than exact prices.</p>
-    </li>
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2022). A Novel MCDM Ensemble Approach of Designing an ELM-Based Predictor for Stock Index Price Forecasting. 
-      <em>Intelligent Decision Technologies</em>, 16(2), 387–406. 
-      <!-- <span class="tag esci">ESCI</span>  -->
-      <a href="https://doi.org/10.3233/IDT-210152" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Builds an ensemble of MCDM-ELM models where a Occurrence-based Rank-Sum ensemble of MCDM decides which models to include and how to weight them. The ensemble beats single ELMs and offers more stable forecasts across different market conditions.</p>
-    </li>
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2021). A TOPSIS-ELM framework for stock index price movement prediction. 
-      <em>Intelligent Decision Technologies</em>, 15(2), 201–220. 
-      <!-- <span class="tag esci">ESCI</span>  -->
-      <a href="https://doi.org/10.3233/IDT-200013" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> An earlier experimentation pairing TOPSIS (a decision tool) with ELM to pick the best ELM-Activation function configurations for binary up/down prediction. Useful if you want a systematic way to choose activation function for ELM model.</p>
-    </li>
-    <li class="pub-item">
-      Dash, R., Samal, S., Dash, R., &amp; Rautray, R. (2019). An integrated TOPSIS crow search-based classifier ensemble: In application to stock index price movement prediction. 
-      <em>Applied Soft Computing</em>, 85, 105784. 
-      <!-- <span class="tag scie">SCIE</span>  -->
-      <a href="https://doi.org/10.1016/j.asoc.2019.105784" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Combines TOPSIS to rank classifiers and Crow Search to tune ensemble weights. On several indices, this hybrid ensemble beats plain majority voting and single classifiers in stock index movement prediction.</p>
-    </li>
-  </ol>
-
-  <h3 class="pub-heading">Conference Proceedings <span class="pub-count">(5)</span></h3>
-  <ol class="pub-list compact">
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2022). Stock Index Movement Prediction: A Crow Search-ELM Approach. 
-      In <em>Innovation in Electrical Power Engineering, Communication, and Computing Technology</em>, pp. 349–356. Springer, Singapore. 
-      <a href="https://doi.org/10.1007/978-981-16-7076-3_30" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Applies Crow Search Algorithm to tune ELM for movement prediction. A compact, practical demo of meta‑heuristic + fast learner for financial forecasting tasks.</p>
-    </li>
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2022). An Empirical Comparison of TOPSIS and VIKOR for Ranking Decision-Making Models. 
-      In <em>Intelligent and Cloud Computing</em>, pp. 429–437. Springer, Singapore. 
-      <a href="https://doi.org/10.1007/978-981-16-9873-6_39" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Compares two popular MCDM methods (TOPSIS vs VIKOR) for ranking benchmark models. Handy guidance when you need to pick a ranking method for model selection.</p>
-    </li>
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2021). A TWV Classifier Ensemble Framework. 
-      In <em>Intelligent and Cloud Computing</em>, 255–262. Springer, Singapore. 
-      <a href="https://doi.org/10.1007/978-981-15-5971-6_28" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Presents a TOPSIS-based Weighted Voting ensemble (classifier combination framework) focused on improving robustness in index movement prediction.</p>
-    </li>
-    <li class="pub-item">
-      Samal, S., &amp; Dash, R. (2021). A Hybrid Fruit Fly ELM Framework for Stock Index Price Movement Prediction. 
-      In <em>2021 International Conference on Advances in Power, Signal, and Information Technology (APSIT)</em>, pp. 1–5. IEEE. 
-      <a href="https://doi.org/10.1109/APSIT52773.2021.9641098" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Combines the Fruit‑Fly optimization algorithm with ELM to tune model parameters for binary movement prediction. A quick, meta‑heuristic based tuning approach that worked well in experiments.</p>
-    </li>
-    <li class="pub-item">
-      Dash, R., Samal, S., Rautray, R., &amp; Dash, R. (2019). A TOPSIS approach of ranking classifiers for stock index price movement prediction. 
-      In <em>Soft Computing in Data Analytics</em>, pp. 665–674. Springer, Singapore. 
-      <a href="https://doi.org/10.1007/978-981-13-0514-6_63" target="_blank" class="doi-link">DOI</a>
-      <p class="pub-summary"><span class="summary-label">Summary:</span> Early work that uses TOPSIS to rank classifiers (RBF, SVM, kNN, etc.) for stock index movement prediction. A principled way to compare base learners beyond single performance evaluation metrics.</p>
-    </li>
-  </ol>
-
- <h3>Research Metrics <small>(Updated: May 2026)</small></h3>
-<div class="metrics-inline">
-  <span class="metric-item"><strong>h-Index:</strong> 6</span>
-  <span class="metric-item"><strong>i10-Index:</strong> 4</span>
-  <span class="metric-item"><strong>Citations:</strong> 154</span>
-</div>
-
-  <footer class="pub-footer">
-    <p><strong>Last updated on 1 May 2026</strong></p>
-  </footer>
-
-  <a href="#teaching" class="down-arrow"></a>
-</section>
-<div class="page-separator"></div>
-
-
-<!-- TEACHING -->
-<section id="teaching" class="fade-section">
-  <h2>Teaching</h2>
-
-  <div class="teaching-intro">
-    <p><strong>Assistant Professor</strong> — Department of Computer Science & Engineering</p>
-    <p>SRM University-AP, Andhra Pradesh</p>
-  </div>
-
-  <div class="teaching-grid">
-    <!-- Course 1 -->
-    <div class="teaching-card">
-      <div class="card-icon">Teaching</div>
-      <h3>Deep Learning</h3>
-      <p class="course-code">CSE 457 | B.Tech (4th Year)</p>
-      <p>Advanced neural architectures: CNNs, RNNs, LSTMs, GANs. Hands-on with <strong>TensorFlow</strong>. Focus on real-world deployment and interpretability.</p>
-    </div>
-
-    <!-- Course 2 -->
-    <div class="teaching-card">
-      <div class="card-icon">Teaching</div>
-      <h3>Data Warehousing & Data Mining</h3>
-      <p class="course-code">CSE 463 | B.Tech (3rd Year)</p>
-      <p>Concepts of data warehousing, and multidimensional modeling. Data mining techniques including classification, clustering, and association rule mining.</p>
-    </div>
-
-<!-- Mentoring -->
-<div class="teaching-card">
-  <div class="card-icon">Mentoring</div>
-  <h3>Research Supervision</h3>
-  <p class="course-code">B.Tech Projects</p>
-  <p>
-    Mentoring <strong>10+ student groups</strong> (B.Tech) in solving <strong>real-world problems</strong> using ML/DL. 
-  </p>
-</div>
-
-  <a href="#biography" class="down-arrow"></a>
-</section>
-<div class="page-separator"></div>
-
-<!-- BIOGRAPHY -->
-<section id="biography" class="fade-section">
-  <h2>Biography</h2>
-
-  <div class="bio-content">
-    <p>
-      I am an <strong>Assistant Professor</strong> in the Department of Computer Science and Engineering at <strong>SRM University-AP</strong>. My research focuses on <em>predictive modeling</em>, <em>hybrid neural networks</em>, and <em>metaheuristic optimization</em> for applications in <strong>financial forecasting</strong> and <strong>healthcare diagnostics</strong>.
-    </p>
-
-    <p>
-      I completed my <strong>Ph.D. in Computer Science & Engineering</strong> from <em>Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India</em> (2025), where I developed optimized Lightweight Neural Networks using MCDM and Evolutionary Optimization algorithms. 
-      <!-- My work has been published in <strong>SCIE/ESCI journals</strong> with over <strong>136 citations</strong>. -->
-    </p>
-
-    <div class="bio-timeline-simple">
-      <div class="bio-entry">
-        <strong>Present:</strong> Assistant Professor<br>
-        Department of Computer Science & Engineering, SEAS<br>
-        SRM University-AP, Amaravati, Andhra Pradesh, India
+      <!-- Earlier -->
+      <div class="tblock">
+        <div class="tblock-head reveal">
+          <p class="mono label">Earlier teaching</p>
+        </div>
+        <ul class="rows">
+          <li class="reveal">
+            <span class="mono dim">Apr — Jul 2025</span>
+            <div><h3>Amity University Rajasthan, Jaipur</h3><p>Assistant Professor · Machine Learning, Deep Learning; curriculum development and predictive-modelling labs</p></div>
+          </li>
+          <li class="reveal">
+            <span class="mono dim">2019 — 2022</span>
+            <div><h3>ITER, Siksha 'O' Anusandhan, Bhubaneswar</h3><p>Teaching Assistant · lab sessions for core CS courses; mentored 15+ undergraduate research projects</p></div>
+          </li>
+        </ul>
       </div>
-      <div class="bio-entry">
-        <!-- <strong>2018 – 2023</strong><br> -->
-         <strong>Ph.D</strong>: 
-        Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India<br>
-        <em><strong>Thesis: </strong>Financial Time Series Analysis: An Integrated Machine Learning-MCDM Approach</em><br>
-        <em><strong>Advisor: 
-          <a href="https://scholar.google.co.in/citations?user=ngRgKl4AAAAJ&hl=en&oi=ao" 
-            target="_blank">Prof. (Dr.) Rajashree Dash</a>
-        </strong></em>
+
+      <!-- FDPs -->
+      <div class="tblock">
+        <div class="tblock-head reveal">
+          <p class="mono label">Faculty development</p>
+        </div>
+        <ul class="rows">
+          <li class="reveal">
+            <span class="mono dim">Jun 2025</span>
+            <div><h3>AI-Powered Tools for Academic Research Writing</h3><p>Amity University Rajasthan</p></div>
+          </li>
+          <li class="reveal">
+            <span class="mono dim">May 2025</span>
+            <div><h3>Research Insights in ML &amp; Neural Networks</h3><p>Amity University Rajasthan</p></div>
+          </li>
+        </ul>
       </div>
-      <!-- <div class="bio-entry">
-        <strong>2016 – 2018</strong><br>
-        M.Tech in CSE, Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India<br>
-        <em>Thesis: To be Updated...</em>
-      </div> -->
     </div>
+  </section>
 
-    <!-- <div class="bio-highlights">
-      <span><strong>10</strong> Publications</span>
-      <span><strong>6</strong> h-index</span>
-      <span><strong>144</strong> Citations</span>
-    </div> -->
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact" data-label="Contact">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="sec-num mono">05</span>
+        <h2>Contact</h2>
+        <span class="rule"></span>
+      </header>
+
+      <p class="contact-lede reveal">Open to research collaborations, student supervision and talks on<br class="br-lg" /> <em>forecasting, optimization &amp; applied ML.</em></p>
+
+      <div class="email reveal">
+        <span class="email-addr">sidharth.s<span class="dim">[at]</span>srmap<span class="dim">[dot]</span>edu<span class="dim">[dot]</span>in</span>
+        <button class="copy mono" type="button" data-u="sidharth.s" data-d="srmap.edu.in"><span>Copy</span><span>Copied ✓</span></button>
+      </div>
+
+      <ul class="links reveal">
+        <li><a href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en" target="_blank" rel="noopener"><span>Google Scholar</span><span class="mono">RoRMRZ4AAAAJ</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://orcid.org/0000-0003-1004-5205" target="_blank" rel="noopener"><span>ORCID</span><span class="mono">0000-0003-1004-5205</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57203780750" target="_blank" rel="noopener"><span>Scopus</span><span class="mono">57203780750</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.webofscience.com/wos/author/record/AAZ-2131-2021" target="_blank" rel="noopener"><span>Web of Science</span><span class="mono">AAZ-2131-2021</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.researchgate.net/profile/Sidharth-Samal" target="_blank" rel="noopener"><span>ResearchGate</span><span class="mono">Sidharth-Samal</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.linkedin.com/in/sidharthsamal" target="_blank" rel="noopener"><span>LinkedIn</span><span class="mono">sidharthsamal</span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://github.com/StormCloudz" target="_blank" rel="noopener"><span>GitHub</span><span class="mono">StormCloudz</span><i aria-hidden="true">↗</i></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span class="mono">© <span id="yr">2026</span> Sidharth Samal</span>
+    <span class="mono">Updated December 2026 · <a href="lab/">this site as a notebook →</a></span>
+    <a href="#top" class="mono">Back to top ↑</a>
   </div>
+</footer>
 
-  <a href="#contact" class="down-arrow"></a>
-</section>
-<div class="page-separator"></div>
-
-<!-- CONTACT -->
-<section id="contact" class="fade-section">
-  <h2>Contact</h2>
-
-  <div class="contact-info">
-  <p>
-    <strong>Email:</strong>
-    <span>sidharth.s[at]srmap[dot]edu[dot]in</span>
-  </p>
-</div>
-
-  <!-- CREATIVE YELLOW HEADING -->
-  <div class="social-heading-wrapper">
-    <h3 class="social-heading">
-      <span class="accent-left"></span>
-      <span class="accent-center">Find me on</span>
-      <span class="accent-right"></span>
-    </h3>
-  </div>
-
-<div class="social-links">
-  <a href="https://scholar.google.co.in/citations?user=RoRMRZ4AAAAJ&hl=en"
-     target="_blank" class="social-icon size-gs" title="Google Scholar">
-    <img src="assets/images/Gscholar_logo.png" alt="Google Scholar">
-  </a>
-
-  <a href="https://orcid.org/0000-0003-1004-5205"
-     target="_blank" class="social-icon size-orcid" title="ORCID">
-    <img src="assets/images/ORCID_logo.png" alt="ORCID">
-  </a>
-
-  <a href="https://www.researchgate.net/profile/Sidharth-Samal"
-     target="_blank" class="social-icon size-rg" title="ResearchGate">
-    <img src="assets/images/researchgate.png" alt="ResearchGate">
-  </a>
-
-  <a href="https://www.scopus.com/authid/detail.uri?authorId=57203780750"
-     target="_blank" class="social-icon size-scopus" title="Scopus">
-    <img src="assets/images/scopus.png" alt="Scopus">
-  </a>
-
-  <a href="https://www.webofscience.com/wos/author/record/AAZ-2131-2021"
-     target="_blank" class="social-icon size-wos" title="Web of Science">
-    <img src="assets/images/wos.png" alt="Web of Science">
-  </a>
-
-  <a href="https://www.linkedin.com/in/sidharthsamal"
-     target="_blank" class="social-icon size-linkedin" title="LinkedIn">
-    <img src="assets/images/linkedin.png" alt="LinkedIn">
-  </a>
-
-  <!-- <a href="mailto:sidharth.s@srmap.edu.in"
-     target="_blank" class="social-icon size-gmail" title="Gmail">
-    <img src="assets/images/gmail.webp" alt="Gmail">
-  </a> -->
-
-  <a href="https://github.com/StormCloudz"
-     target="_blank" class="social-icon size-github" title="GitHub">
-    <img src="assets/images/github.png" alt="GitHub">
-  </a>
-</div>
-
-  <a href="#home" class="down-arrow top"></a>
-</section>
-
-  </main>
-</div>
-
-<script>
-/* Highlight Active Section in Sidebar */
-const sections = document.querySelectorAll("section");
-const navLinks = document.querySelectorAll(".menu a");
-function updateHighlight() {
-  let id = "";
-  sections.forEach(sec => {
-    const r = sec.getBoundingClientRect();
-    if (r.top <= window.innerHeight * 0.5 && r.bottom >= window.innerHeight * 0.5) id = sec.id;
-  });
-  navLinks.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#" + id));
-}
-window.addEventListener("scroll", updateHighlight);
-updateHighlight();
-
-/* Fade-in on Scroll */
-const fadeSections = document.querySelectorAll('.fade-section');
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) entry.target.classList.add('visible');
-  });
-}, { threshold: 0.05 });
-fadeSections.forEach(s => observer.observe(s));
-
-/* Hamburger Menu Toggle */
-const hamburger = document.getElementById('hamburger');
-const sidebar = document.querySelector('.sidebar');
-
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('open');
-  sidebar.classList.toggle('open');
-});
-
-/* Close menu on link click (mobile) */
-navLinks.forEach(link => {
-  link.addEventListener('click', () => {
-    if (window.innerWidth <= 992) {
-      hamburger.classList.remove('open');
-      sidebar.classList.remove('open');
-    }
-  });
-});
-</script>
-
+<script src="assets/main.js" defer></script>
 </body>
 </html>
